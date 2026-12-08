@@ -6,5 +6,5 @@
   <circle cx="26" cy="32" r="20" stroke="#C88A1E" stroke-width="1.5"/>
   <text x="60" y="30" fill="#0A1D35" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="1.2">MERIDIAN TRADE</text>
   <line x1="60" y1="36" x2="226" y2="36" stroke="#DDE3EC" stroke-width="1"/>
-  <text x="60" y="48" fill="#4A5A6E" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.5">IMPORT &amp; EXPORT · DEMO</text>
+  <text x="60" y="48" fill="#4A5A6E" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.5">IMPORT &amp; EXPORT</text>
 </svg>

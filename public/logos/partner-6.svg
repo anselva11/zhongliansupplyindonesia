@@ -4,5 +4,5 @@
   <path d="M21 25H31M21 31H31M21 25V33M31 25V33" stroke="#C88A1E" stroke-width="2" stroke-linecap="square"/>
   <text x="60" y="30" fill="#0A1D35" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="1.2">HARBORLINE</text>
   <line x1="60" y1="36" x2="226" y2="36" stroke="#DDE3EC" stroke-width="1"/>
-  <text x="60" y="48" fill="#4A5A6E" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.5">FREIGHT &amp; PORT · DEMO</text>
+  <text x="60" y="48" fill="#4A5A6E" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.5">FREIGHT &amp; PORT</text>
 </svg>
