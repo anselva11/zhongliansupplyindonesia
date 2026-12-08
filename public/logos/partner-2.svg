@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" width="240" height="64" fill="none">
+  <rect x="4" y="10" width="44" height="44" rx="2" stroke="#102B50" stroke-width="2.5" fill="#F3F5F8"/>
+  <path d="M13 21H39M13 43H39M19 21V43M33 21V43M26 21V43" stroke="#102B50" stroke-width="2.6" stroke-linecap="square"/>
+  <rect x="12" y="18" width="28" height="4" fill="#102B50"/>
+  <rect x="12" y="42" width="28" height="4" fill="#102B50"/>
+  <text x="60" y="30" fill="#0A1D35" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="1.2">EASTGATE MFG</text>
+  <line x1="60" y1="36" x2="226" y2="36" stroke="#DDE3EC" stroke-width="1"/>
+  <text x="60" y="48" fill="#4A5A6E" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.5">INDUSTRIAL SUPPLY · DEMO</text>
+</svg>

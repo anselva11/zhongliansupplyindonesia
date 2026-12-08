@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --zl-navy: #102B50;
+  --zl-navy-dark: #0A1D35;
+  --zl-blue: #1B4778;
+  --zl-white: #FFFFFF;
+  --zl-gray-light: #F3F5F8;
+  --zl-gray-steel: #8794A5;
+  --zl-border: #DDE3EC;
+  --zl-ink: #0F1E33;
+  --zl-ink-muted: #4A5A6E;
+  --zl-accent-gold: #C88A1E;
+}
+
+@theme inline {
+  --color-navy-primary: #102B50;
+  --color-navy-dark: #0A1D35;
+  --color-corporate-blue: #1B4778;
+  --color-surface-light: #F3F5F8;
+  --color-steel-gray: #8794A5;
+  --color-border-hairline: #DDE3EC;
+  --color-ink-primary: #0F1E33;
+  --color-ink-muted: #4A5A6E;
+  --font-sans: var(--font-plus-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-ibm-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--zl-white);
+  color: var(--zl-ink);
+  font-family: var(--font-plus-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #102B50;
+  color: #ffffff;
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" width="240" height="64" fill="none">
+  <rect x="4" y="10" width="44" height="44" rx="2" fill="#102B50"/>
+  <path d="M26 17V47M13 24.5L39 39.5M39 24.5L13 39.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="square"/>
+  <path d="M26 17L22 21M26 17L30 21M26 47L22 43M26 47L30 43" stroke="#FFFFFF" stroke-width="2" stroke-linecap="square"/>
+  <circle cx="26" cy="32" r="4" fill="#102B50" stroke="#C88A1E" stroke-width="2"/>
+  <text x="60" y="30" fill="#0A1D35" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="1.2">PACIFIC HARVEST</text>
+  <line x1="60" y1="36" x2="226" y2="36" stroke="#DDE3EC" stroke-width="1"/>
+  <text x="60" y="48" fill="#4A5A6E" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.5">COLD CHAIN &amp; FOODS · DEMO</text>
+</svg>

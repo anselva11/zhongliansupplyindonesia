@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" width="240" height="64" fill="none">
+  <polygon points="26,10 45,21 45,43 26,54 7,43 7,21" fill="#102B50"/>
+  <polygon points="26,17 29.5,27.5 40,31 29.5,34.5 26,45 22.5,34.5 12,31 22.5,27.5" fill="#FFFFFF"/>
+  <circle cx="26" cy="31" r="2.5" fill="#C88A1E"/>
+  <text x="60" y="30" fill="#0A1D35" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="1.2">NORTHSTAR COLD</text>
+  <line x1="60" y1="36" x2="226" y2="36" stroke="#DDE3EC" stroke-width="1"/>
+  <text x="60" y="48" fill="#4A5A6E" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.5">FROZEN CARGO · DEMO</text>
+</svg>
