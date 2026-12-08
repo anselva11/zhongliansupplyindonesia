@@ -4,9 +4,18 @@ export interface DemoPartner {
   sector: string;
   code: string;
   logo: string;
+  url?: string;
 }
 
 export const DEMO_PARTNERS: DemoPartner[] = [
+  {
+    id: "global-expor-indonesia",
+    name: "GLOBAL EXPOR INDONESIA",
+    sector: "Export-Import & Ocean Freight",
+    code: "GEI",
+    logo: "/logos/global-expor-indonesia.png",
+    url: "https://globalexporindonesia.com",
+  },
   {
     id: "partner-1",
     name: "PACIFIC HARVEST FOODS",

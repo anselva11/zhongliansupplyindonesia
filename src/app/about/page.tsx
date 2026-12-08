@@ -8,11 +8,13 @@ import {
   Handshake,
   Clock,
   Award,
+  ArrowUpRight,
 } from "lucide-react";
 import PageHeader from "@/components/PageHeader";
 import SectionHeading from "@/components/SectionHeading";
 import CTASection from "@/components/CTASection";
 import Reveal from "@/components/Reveal";
+import { SITE_CONFIG } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -160,6 +162,20 @@ export default function AboutPage() {
                   </li>
                 ))}
               </ul>
+              <div className="pt-4 border-t border-[#DDE3EC] flex flex-wrap items-center gap-3 text-sm">
+                <span className="text-[#4A5A6E] font-medium">
+                  Connected Export-Import &amp; Freight Partner:
+                </span>
+                <a
+                  href={SITE_CONFIG.affiliatedPartner.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 font-bold text-[#102B50] hover:text-[#1B4778] transition-colors"
+                >
+                  <span>{SITE_CONFIG.affiliatedPartner.name} (globalexporindonesia.com)</span>
+                  <ArrowUpRight className="w-4 h-4" />
+                </a>
+              </div>
             </div>
           </Reveal>
         </div>
@@ -223,6 +239,20 @@ export default function AboutPage() {
                   </li>
                 ))}
               </ul>
+              <div className="pt-4 border-t border-[#DDE3EC] flex flex-wrap items-center gap-3 text-sm">
+                <span className="text-[#4A5A6E] font-medium">
+                  Connected Export-Import &amp; Freight Partner:
+                </span>
+                <a
+                  href={SITE_CONFIG.affiliatedPartner.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 font-bold text-[#102B50] hover:text-[#1B4778] transition-colors"
+                >
+                  <span>{SITE_CONFIG.affiliatedPartner.name} (globalexporindonesia.com)</span>
+                  <ArrowUpRight className="w-4 h-4" />
+                </a>
+              </div>
             </div>
 
             <div className="lg:col-span-5">

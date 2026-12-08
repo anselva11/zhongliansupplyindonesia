@@ -25,6 +25,20 @@ export default function Footer() {
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#8794A5]">
               {SITE_CONFIG.tagline}
             </p>
+            <div className="pt-2 border-t border-white/10">
+              <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-[#8794A5] mb-1.5">
+                Affiliated Export-Import Network
+              </p>
+              <a
+                href={SITE_CONFIG.affiliatedPartner.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-white hover:text-[#CBD5E1] transition-colors"
+              >
+                <span>{SITE_CONFIG.affiliatedPartner.name}</span>
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+            </div>
           </div>
 
           {/* Quick Navigation */}

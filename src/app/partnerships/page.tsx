@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
+import Image from "next/image";
 import {
   Factory,
   Ship,
@@ -10,12 +11,14 @@ import {
   Wrench,
   Briefcase,
   CheckCircle2,
+  ArrowUpRight,
 } from "lucide-react";
 import PageHeader from "@/components/PageHeader";
 import SectionHeading from "@/components/SectionHeading";
 import PartnerMarquee from "@/components/PartnerMarquee";
 import PartnershipForm from "@/components/PartnershipForm";
 import Reveal from "@/components/Reveal";
+import { SITE_CONFIG } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Business Partnerships",
@@ -123,6 +126,44 @@ export default function PartnershipsPage() {
             align="center"
           />
           <PartnerMarquee />
+
+          {/* Connected International Trade Partner: Global Expor Indonesia */}
+          <div className="bg-white border border-[#DDE3EC] p-7 sm:p-10 rounded-[2px] flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+            <div className="flex flex-col sm:flex-row sm:items-center gap-6">
+              <div className="shrink-0 bg-[#F3F5F8] border border-[#DDE3EC] px-6 py-4 rounded-[2px] inline-flex items-center justify-center">
+                <Image
+                  src={SITE_CONFIG.affiliatedPartner.logo}
+                  alt={SITE_CONFIG.affiliatedPartner.name}
+                  width={240}
+                  height={88}
+                  className="h-16 w-auto object-contain"
+                />
+              </div>
+              <div className="space-y-1.5 max-w-2xl">
+                <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#1B4778]">
+                  Connected Export-Import &amp; Freight Partner
+                </p>
+                <h3 className="text-xl sm:text-2xl font-bold text-[#0A1D35]">
+                  {SITE_CONFIG.affiliatedPartner.name}
+                </h3>
+                <p className="text-sm sm:text-base text-[#4A5A6E] leading-relaxed">
+                  Integrated export-import facilitation, customs clearance (PEB/NPE &amp; COO), and FCL/LCL/Reefer ocean freight services connecting seamlessly with Zhonglian Supply Chain warehousing operations.
+                </p>
+              </div>
+            </div>
+
+            <div className="shrink-0">
+              <a
+                href={SITE_CONFIG.affiliatedPartner.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-[#102B50] hover:bg-[#1B4778] text-white text-sm font-bold px-6 py-3.5 rounded-[2px] transition-colors"
+              >
+                <span>Visit globalexporindonesia.com</span>
+                <ArrowUpRight className="w-4 h-4" />
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 

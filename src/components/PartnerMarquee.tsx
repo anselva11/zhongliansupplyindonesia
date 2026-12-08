@@ -8,21 +8,40 @@ import { DEMO_PARTNERS } from "@/data/partners";
 function PartnerLogoCard({
   name,
   logo,
+  url,
 }: {
   name: string;
   logo: string;
+  url?: string;
 }) {
-  return (
-    <div className="shrink-0 w-[300px] sm:w-[340px] bg-white border border-[#DDE3EC] px-7 py-6 flex items-center justify-center select-none rounded-[2px] grayscale hover:grayscale-0 opacity-90 hover:opacity-100 transition-all duration-200 hover:border-[#102B50]">
-      <Image
-        src={logo}
-        alt={`${name} Partner Logo`}
-        width={260}
-        height={70}
-        className="h-16 w-auto object-contain"
-      />
-    </div>
+  const cardClasses =
+    "shrink-0 w-[300px] sm:w-[340px] h-[112px] bg-white border border-[#DDE3EC] px-7 py-5 flex items-center justify-center select-none rounded-[2px] grayscale hover:grayscale-0 opacity-90 hover:opacity-100 transition-all duration-200 hover:border-[#102B50]";
+
+  const content = (
+    <Image
+      src={logo}
+      alt={`${name} Logo`}
+      width={260}
+      height={70}
+      className="max-h-16 w-auto object-contain"
+    />
   );
+
+  if (url) {
+    return (
+      <a
+        href={url}
+        target="_blank"
+        rel="noopener noreferrer"
+        title={`Visit ${name}`}
+        className={cardClasses}
+      >
+        {content}
+      </a>
+    );
+  }
+
+  return <div className={cardClasses}>{content}</div>;
 }
 
 export default function PartnerMarquee() {
@@ -69,6 +88,7 @@ export default function PartnerMarquee() {
             key={`${partner.id}-${idx}`}
             name={partner.name}
             logo={partner.logo}
+            url={partner.url}
           />
         ))}
       </motion.div>

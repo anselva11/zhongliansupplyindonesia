@@ -12,7 +12,18 @@ export const SITE_CONFIG = {
     addressLine2: "",
     operatingHours: "08:00 - 17:00",
   },
+  affiliatedPartner: {
+    name: "Global Expor Indonesia",
+    url: "https://globalexporindonesia.com",
+    logo: "/logos/global-expor-indonesia.png",
+    description:
+      "International export-import, customs clearance, and ocean freight partner supporting cross-border cargo flows.",
+  },
   socialLinks: [
+    {
+      label: "Global Expor Indonesia",
+      href: "https://globalexporindonesia.com",
+    },
     {
       label: "WhatsApp",
       href: "https://wa.me/62881024184996?text=Hello%20Zhonglian%20Supply%20Chain%2C%20I%20would%20like%20to%20discuss%20warehousing%20services.",
